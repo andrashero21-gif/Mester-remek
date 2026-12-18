@@ -1,1 +1,1 @@
-# Itt a dokumentáció és a prezentáció lesz.
+# Itt a dokumentáció, prezebtáció és a poject kövelelményének teljesítésének naplózása.
