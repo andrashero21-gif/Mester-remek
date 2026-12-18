@@ -16,9 +16,8 @@ A **Horizon Med Diagnostics Kft.** laborvizsgálatokkal, képalkotó diagnosztik
 
 ## Repó felépítése
 * `README.md` – projektáttekintés, telephelyek, csapat és mappastruktúra.
-* `halozat/cimzes/` – IPv4/IPv6 címzési terv és DHCP-kiosztások.
-* `halozat/topologia/` – a `horizonmed.pkt` Packet Tracer fájl.
-* `halozat/configok/` – mentett eszközkonfigurációk és minták.
+* `halozat cimzes` – IPv4/IPv6 címzési terv és DHCP-kiosztások.
+* `halozat configok ` – mentett eszközkonfigurációk és minták PKT fájl.
 * `szerverek/` – VM-es és szimulált szerverszolgáltatások leírása.
 * `dokumentacio/` – követelménykövetés és műszaki jegyzetek.
 * `teszteles/` – tesztterv és ellenőrzési eredmények.
