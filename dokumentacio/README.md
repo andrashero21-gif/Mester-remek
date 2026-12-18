@@ -1,1 +1,1 @@
-# Itt a dokumentáció lesz.
+# Itt a dokumentáció és a prezentáció lesz.
