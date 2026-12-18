@@ -1,1 +1,0 @@
-cimzesi terv
